@@ -1,0 +1,100 @@
+ARRAY|Indexed collection of elements.
+STACK|Last in first out structure.
+QUEUE|First in first out structure.
+TREE|Hierarchical data structure.
+GRAPH|Nodes connected by edges.
+NODE|Basic unit in structures.
+EDGE|Connection between nodes.
+HASH|Maps keys to values.
+SORT|Arrange data in order.
+SEARCH|Find an item quickly.
+LOOP|Repeats a block of code.
+CLASS|Blueprint for objects.
+OBJECT|Instance of a class.
+POINTER|Stores memory address.
+VECTOR|Dynamic array container.
+LIST|Linked sequence of nodes.
+MAP|Associative key-value container.
+SET|Unique elements container.
+PAIR|Stores two values.
+STRING|Sequence of characters.
+CHAR|Single text character.
+INT|Integer data type.
+FLOAT|Decimal number type.
+BOOL|True or false value.
+CONST|Immutable variable qualifier.
+DEBUG|Find and fix errors.
+BUILD|Compile project files.
+CODE|Instructions for computer.
+LOGIC|Reasoning in computation.
+ARDUINO|Popular microcontroller platform.
+SERVO|Position-controlled motor.
+MOTOR|Converts energy to motion.
+SENSOR|Detects physical changes.
+GYRO|Measures rotational motion.
+RELAY|Electrically operated switch.
+ROBOT|Programmable machine system.
+WHEEL|Rotating motion component.
+AXIS|Reference line for motion.
+PWM|Pulse width modulation.
+VOLT|Electrical potential unit.
+AMP|Electrical current unit.
+OHM|Electrical resistance unit.
+WIRE|Conductive connection path.
+LED|Light emitting diode.
+BUZZER|Produces audible tones.
+SWITCH|Controls circuit flow.
+GATE|Basic logic component.
+XOR|Exclusive OR logic gate.
+AND|Outputs true when all true.
+NOT|Inverts logical input.
+NAND|Inverse AND gate.
+NOR|Inverse OR gate.
+MUX|Multiplexer signal selector.
+DEMUX|Signal distribution circuit.
+CLOCK|Timing signal source.
+LATCH|Stores one bit.
+FLIPFLOP|Edge-triggered memory element.
+LOGISIM|Digital circuit simulator.
+BUS|Shared communication pathway.
+RAM|Temporary data storage.
+ROM|Permanent data storage.
+ALU|Arithmetic logic unit.
+CPU|Central processing unit.
+BIT|Smallest data unit.
+BYTE|Eight bits together.
+CACHE|Fast temporary storage.
+REGISTER|Small high-speed memory.
+BINARY|Base two numbering system.
+DECIMAL|Base ten numbering system.
+INPUT|Data entering system.
+OUTPUT|Data leaving system.
+SIGNAL|Electrical information carrier.
+STATE|Current system condition.
+EVENT|Something that triggers action.
+TASK|Unit of work.
+THREAD|Lightweight execution path.
+ERROR|Unexpected program issue.
+FILE|Stored data collection.
+FOLDER|Container for files.
+DISK|Persistent storage device.
+POWER|Rate of energy transfer.
+START|Begin execution process.
+STOP|End execution process.
+RESET|Return to initial state.
+RUN|Execute a program.
+TEST|Verify correct behavior.
+VALUE|Stored piece of data.
+INDEX|Position within collection.
+KEY|Identifier for lookup.
+DATA|Information being processed.
+PATH|Route to a file.
+BUFFER|Temporary holding area.
+TOKEN|Meaningful input element.
+PARSE|Analyze structured input.
+MERGE|Combine sorted sequences.
+ROOT|Top node in tree.
+LEAF|Terminal tree node.
+DEPTH|Distance from root.
+WIDTH|Horizontal measurement span.
+HEIGHT|Vertical measurement span.
